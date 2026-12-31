@@ -481,4 +481,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/AmirLakra/Leetcode/tree/master/0455-assign-cookies) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/AmirLakra/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
