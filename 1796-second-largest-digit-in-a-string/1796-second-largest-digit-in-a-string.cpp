@@ -1,20 +1,20 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        vector<int> arr;
-        for(int i = 0 ; i < s.size() ; i++){
-            unsigned char c = s[i];
-            if(isdigit(c)){
-                arr.push_back(c - '0');
+        int first = -1, second = -1;
+
+        for (unsigned char c : s) {
+            if (isdigit(c)) {
+                int d = c - '0';
+                if (d > first) {
+                    second = first;
+                    first = d;
+                } else if (d < first && d > second) {
+                    second = d;
+                }
             }
         }
-        sort(arr.begin(),arr.end());
-        auto result = unique(arr.begin(), arr.end());
-        arr.erase(result,arr.end());
-        int n = arr.size();
-        if(arr.size() > 1){
-            return arr[n-2];
-        }
-        return -1;
+
+        return second;
     }
 };
